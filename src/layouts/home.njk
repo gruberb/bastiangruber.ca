@@ -8,37 +8,27 @@ fullBleed: true
       <span class="chip">Staff Software Engineer · Mozilla</span>
       <h1>{{ site.name }}</h1>
       <div class="lede">{{ content | safe }}</div>
-      <dl class="facts">
-        <div>
-          <dt class="mono-label">Book</dt>
-          <dd><a href="https://rustwebdevelopment.com" target="_blank" rel="noopener">Rust Web Development</a><span class="sep">·</span>Manning, 2nd ed. in progress</dd>
-        </div>
-        <div>
-          <dt class="mono-label">Find me</dt>
-          <dd>
-            {%- for item in site.socialLinks %}{% if item.text != "Book" %}
-            {%- if not loop.first %}<span class="sep">·</span>{% endif -%}
-            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.text }}</a>
-            {%- endif %}{% endfor -%}
-          </dd>
-        </div>
-        <div>
-          <dt class="mono-label">Résumé</dt>
-          <dd><a href="{{ '/cv/' | url }}">View CV</a></dd>
-        </div>
-      </dl>
     </div>
 
-    <div class="codecard" aria-hidden="true">
-      <div class="codecard__head"><span class="mono-label">src/main.rs</span><span class="mono-label">Rust</span></div>
-      <pre class="codecard__code"><span class="ln">1</span><span class="k">use</span> axum::{response::<span class="t">Json</span>, routing::get, <span class="t">Router</span>};
-<span class="ln">2</span>
-<span class="ln">3</span><span class="k">async fn</span> <span class="f">hello</span>() -&gt; <span class="t">Json</span>&lt;&amp;<span class="k">'static</span> <span class="t">str</span>&gt; {
-<span class="ln">4</span>    <span class="t">Json</span>(<span class="s">"Building with Rust!"</span>)
-<span class="ln">5</span>}
-<span class="ln">6</span>
-<span class="ln">7</span><span class="c">// "Building with Rust!" 🦀</span></pre>
-    </div>
+    <dl class="facts">
+      <div>
+        <dt class="mono-label">Book</dt>
+        <dd><a href="https://rustwebdevelopment.com" target="_blank" rel="noopener">Rust Web Development</a><span class="sep">·</span>Manning, 2nd ed. in progress</dd>
+      </div>
+      <div>
+        <dt class="mono-label">Find me</dt>
+        <dd>
+          {%- for item in site.socialLinks %}{% if item.text != "Book" %}
+          {%- if not loop.first %}<span class="sep">·</span>{% endif -%}
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.text }}</a>
+          {%- endif %}{% endfor -%}
+        </dd>
+      </div>
+      <div>
+        <dt class="mono-label">Résumé</dt>
+        <dd><a href="{{ '/cv/' | url }}">View CV</a></dd>
+      </div>
+    </dl>
   </div>
 </section>
 
@@ -55,7 +45,7 @@ fullBleed: true
 </section>
 
 <section class="wrap section section--flush">
-  <div class="section__head"><h2>Beyond the blog</h2></div>
+  <div class="section__head"><h2>More of my work</h2></div>
   <div class="tiles">
     <a class="tile" href="{{ '/talks/' | url }}">
       <span class="mono-label">Talks &amp; Interviews</span>

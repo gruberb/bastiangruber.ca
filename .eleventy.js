@@ -29,8 +29,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPlugin(syntaxHighlight);
 
   // Frames fenced code blocks (Prism output, or a bare <pre> for fences without a
-  // language) with a label and copy button. A <pre> with any other class, like the
-  // home code card, is left alone.
+  // language) with a label and copy button. A <pre> with any other class is left alone.
   eleventyConfig.addTransform("wrapCodeblocks", (content, outputPath) => {
     if (!outputPath || !outputPath.endsWith(".html")) {
       return content;

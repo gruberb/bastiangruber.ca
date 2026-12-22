@@ -6,7 +6,10 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-21
+
 ### Added
+- Punktespiegel on the projects page.
 - Dark mode that follows the system setting, with a toggle in the top bar that remembers the choice.
 - Blog index search (`/` to focus) and topic filters; posts grouped by year.
 - Article table of contents rendered at build time, with scroll tracking in the sidebar and a collapsible version on narrow screens.
@@ -18,4 +21,7 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 - Sticky top bar with breadcrumb and reading progress; new footer.
 - Syntax highlighting colors now come from theme tokens instead of the Prism One Light theme.
 - Talks, Projects and About headers restyled to match.
+- Home hero: removed the code card; the book, links and résumé list now sits beside the intro.
+- Home section "Beyond the blog" is now "More of my work".
+- New screenshots for WorkLedger and the LCLC pool dashboard, and updated descriptions for both.
 - Point Fantasy Puck links to the new `fantasy-puck.ca` domain (projects page and `love-my-tools` blog post).
