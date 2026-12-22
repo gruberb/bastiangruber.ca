@@ -6,6 +6,9 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 
 ## [Unreleased]
 
+### Removed
+- Outdated `code.novanexus.ca` link from the CV.
+
 ## [1.1.0] - 2026-12-21
 
 ### Added
