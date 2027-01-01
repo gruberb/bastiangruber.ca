@@ -560,11 +560,14 @@
   }
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
+  /* Matches the side padding of the top bar and .wrap. */
   :root {
-    --gutter: 1.25rem;
+    --gutter: 1rem;
   }
+}
 
+@media (max-width: 680px) {
   .post-hero {
     padding-top: 3rem;
   }

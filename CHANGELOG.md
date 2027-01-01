@@ -6,8 +6,14 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 
 ## [Unreleased]
 
+## [1.1.1] - 2027-01-01
+
+### Changed
+- Narrow screens: content lines up with the top bar, home page spacing is tighter, and the book, links and résumé list has no divider lines.
+
 ### Removed
 - Outdated `code.novanexus.ca` link from the CV.
+- "Staff Software Engineer · Mozilla" label above the name on the home page.
 
 ## [1.1.0] - 2026-12-21
 

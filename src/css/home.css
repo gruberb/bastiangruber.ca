@@ -10,7 +10,7 @@
 }
 
 .home-hero h1 {
-  margin: 0.9rem 0 1.25rem;
+  margin: 0 0 1.25rem;
   font-size: 3.5rem;
   font-weight: 400;
   letter-spacing: -0.03em;
@@ -67,7 +67,8 @@
 }
 
 .section {
-  padding: 4rem 1.5rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
 }
 
 .section--flush {
@@ -144,9 +145,32 @@
 }
 
 @media (max-width: 860px) {
+  .home-hero {
+    padding: 2.5rem 0;
+  }
+
   .home-hero__grid {
     grid-template-columns: 1fr;
-    gap: 2.5rem;
+    gap: 1.75rem;
+  }
+
+  /* Stacked, the list sits right above the hero divider, so row lines only add clutter. */
+  .facts,
+  .facts > div {
+    border: 0;
+  }
+
+  .facts > div {
+    padding: 0.35rem 0;
+  }
+
+  .section {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .section--flush {
+    padding-top: 0;
   }
 
   .home-hero h1 {
@@ -163,16 +187,7 @@
 }
 
 @media (max-width: 680px) {
-  .home-hero {
-    padding-top: 3rem;
-  }
-
   .facts > div {
     grid-template-columns: 5.5rem 1fr;
-  }
-
-  .section {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
   }
 }

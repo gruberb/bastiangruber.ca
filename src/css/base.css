@@ -194,11 +194,15 @@ a.chip:hover {
   color: var(--accent);
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
+  /* Same side padding as the top bar, so the logo and page content line up. */
   .wrap {
-    padding: 0 1.25rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
+}
 
+@media (max-width: 680px) {
   .page-hero {
     padding-top: 3rem;
   }
