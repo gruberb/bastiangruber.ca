@@ -6,6 +6,11 @@ The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/
 
 ## [Unreleased]
 
+## [1.1.2] - 2027-01-02
+
+### Changed
+- Articles: tags moved from above the title into the metadata rows, and all of a post's tags are listed instead of only the first.
+
 ## [1.1.1] - 2027-01-01
 
 ### Changed

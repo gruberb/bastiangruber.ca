@@ -23,13 +23,6 @@
   padding: 4.5rem 0 2.5rem;
 }
 
-.kicker {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 1.25rem;
-}
-
 .post-hero h1 {
   font-size: 2.875rem;
   font-weight: 400;
@@ -68,6 +61,12 @@
 .meta__row dd {
   grid-column: 2;
   font-size: 0.9375rem;
+}
+
+.meta__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
 .meta__row dd a {

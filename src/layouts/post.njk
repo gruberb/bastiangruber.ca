@@ -3,7 +3,7 @@ layout: base.njk
 fullBleed: true
 ---
 {%- set doc = content | outline -%}
-{%- set topic = (tags | pageTags) | first -%}
+{%- set topics = tags | pageTags -%}
 {%- set olderPost = collections.posts | getPreviousCollectionItem(page) -%}
 {%- set newerPost = collections.posts | getNextCollectionItem(page) -%}
 
@@ -11,9 +11,6 @@ fullBleed: true
   <header class="gridhero">
     <div class="post-grid post-hero">
       <div class="post-grid__main">
-        <div class="kicker">
-          {%- if topic %}<a class="chip" href="{{ ('/tags/' + topic + '/') | url }}">{{ topic }}</a>{% endif %}
-        </div>
         <h1>{{ title }}</h1>
         {%- if description %}
         <p class="lede">{{ description }}</p>
@@ -31,6 +28,16 @@ fullBleed: true
       <dt class="mono-label">Reading</dt>
       <dd>{{ content | readingTime }} · {{ content | wordCount }} words</dd>
     </div></div>
+    {%- if topics.length %}
+    <div class="meta__row"><div class="post-grid">
+      <dt class="mono-label">Tags</dt>
+      <dd class="meta__tags">
+        {%- for topic in topics %}
+        <a class="chip" href="{{ ('/tags/' + topic + '/') | url }}">{{ topic }}</a>
+        {%- endfor %}
+      </dd>
+    </div></div>
+    {%- endif %}
   </dl>
 
   <div class="post-grid post-body">
